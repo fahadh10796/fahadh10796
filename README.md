@@ -20,8 +20,9 @@
 | [agentic-ai-test-agent](https://github.com/fahadh10796/agentic-ai-test-agent) | MCP-style AI test agent in Python — plans steps, calls read-only tools (API, logs, DB checks), writes a clear failure report with evidence | Demo **PASS 12/12 assertions** · 11 tests passing |
 | [kafka-event-test-harness](https://github.com/fahadh10796/kafka-event-test-harness) | Kafka event testing with Python + Robot Framework — unique event IDs, poll with timeout (no fixed sleeps), field-level assertions, enquiry check | Demo **stored=3, errors=1** (invalid event rejected with reason) · 13 tests passing |
 | [agent-eval-suite](https://github.com/fahadh10796/agent-eval-suite) | Evaluation suite for AI agents — golden cases, scored checks for correctness, tool use and safety, CI-ready report with latency/cost estimates | **12/12 cases (100%), 28/28 assertions**, avg 60.9 ms, est. $0.01523 (estimate, mock) · 11 tests passing |
+| [multi-agent-qa-team](https://github.com/fahadh10796/multi-agent-qa-team) | One agent tests, five agents verify — Planner, Test Generator, Executor, Verifier, Reporter; Verifier independently catches wrong Executor claims | Happy path **5 agents PASS, Verifier 3/3** · flawed Executor **1 mismatch caught** · 10 tests passing |
 
-All three: Python, standard library only for the demos — clone and run, no API key needed. Generic, sanitised examples only; no company or customer data. Limits are stated in each README (e.g. Robot Framework file and real-Kafka Docker mode are provided but were not executed in the demo environment; eval cost is a labelled mock estimate).
+All four: Python, standard library only for the demos — clone and run, no API key needed. Generic, sanitised examples only; no company or customer data. Limits are stated in each README (e.g. Robot Framework file and real-Kafka Docker mode are provided but were not executed in the demo environment; eval cost is a labelled mock estimate).
 
 ## Tech stack
 
